@@ -1,5 +1,5 @@
 # AD_evtx_tool
-Windows AD 事件日誌分析工具，專為 CTF / 資安SOC設計
+Windows AD 事件日誌分析工具，專為 CTF / AD分析設計
 
 
 ## 這是什麼
@@ -28,7 +28,7 @@ pip install python-evtx lxml
 ## 使用方式
 
 ```bash
-python3 evtx_analyzer.py
+python3 evtx_tool.py
 ```
 
 開啟後直接點選 `.evtx` 檔案即可開始分析
